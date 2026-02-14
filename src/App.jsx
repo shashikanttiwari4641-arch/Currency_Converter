@@ -28,7 +28,7 @@ function App() {
 
   return (
     <div
-        className="w-full h-screen flex flex-wrap justify-center items-center bg-cover bg-no-repeat"
+        className="w-full min-h-screen flex flex-wrap justify-center items-center bg-cover bg-center bg-no-repeat px-4"
         style={{
             
   backgroundImage: "url('/bg_image.jpg')",
